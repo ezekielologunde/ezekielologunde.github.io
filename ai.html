@@ -81,7 +81,7 @@
 
     <article class="exhibit" id="exhibit-d" aria-labelledby="xd-title">
       <p class="xtag"><span class="xtag__id">Exhibit D</span><span class="xtag__what">AI security</span></p>
-      <h3 class="exhibit__title" id="xd-title">AI proposes, evidence decides</h3>
+      <h2 class="exhibit__title" id="xd-title">AI proposes, evidence decides</h2>
       <p class="meta-row"><span><b>Sources:</b> the Breakwater paper and phase work (doctoral coursework), and the design notes of two systems I run</span><span><b>Status:</b> research in progress; praxis began fall 2026</span></p>
       <dl class="figures">
         <div><dt data-count="7">7</dt><dd>AI-assisted techniques, each tied to the evidence that must exist before its output counts</dd></div>
@@ -89,7 +89,7 @@
         <div><dt data-count="5">5</dt><dd>stages before an automated fix runs: simulate, verify, approve, execute, health-check</dd></div>
       </dl>
 
-      <h4 class="sub" style="margin-top:36px">D.1 Threat model: letting a language model near systems I run</h4>
+      <h3 class="sub" style="margin-top:36px">D.1 Threat model: letting a language model near systems I run</h3>
       <p class="plain"><b>In plain English:</b> a map of how an AI assistant connected to my own systems could be misused, and the safeguard I put in place at each step.</p>
       <p class="rv" style="max-width:66ch">Two of my own systems use a <abbr title="An AI system that reads and writes text, such as a chat assistant.">language model</abbr>: my operations platform, HoWz, has a question pane where a model may suggest changes, and the lab runs a small local model on a CPU. Pick any part of the flow to see what can go wrong there and the control in the design.</p>
       <div class="tm" data-tm>
@@ -131,7 +131,7 @@
 
       <div class="split split--rev" style="margin-top:48px">
         <div class="rv">
-          <h4 class="sub">D.2 The rule, in the research</h4>
+          <h3 class="sub">D.2 The rule, in the research</h3>
           <p class="plain"><b>In plain English:</b> in my research an AI tool may point at a possible problem, but the problem only counts once a real test confirms it.</p>
           <p>Language models are fast and confidently wrong often enough that I do not let one close a finding. In the Breakwater paper every AI-assisted technique gets the same treatment: it may propose candidates and rank them, but a finding closes only when a measured or scoped, simulated witness exists. AutoML ranks known <abbr title="Common Vulnerabilities and Exposures: the public ID number given to each known security flaw.">CVE</abbr> features; it does not discover vulnerabilities. An <abbr title="Large language model: the kind of AI behind chat assistants, which reads and writes text.">LLM</abbr> proposes fuzzing inputs; the proof is the crash, not the model&rsquo;s description of one.</p>
         </div>
@@ -152,7 +152,7 @@
         </div>
       </div>
 
-      <h4 class="sub" style="margin-top:44px">D.3 AI as the target: defending the models themselves</h4>
+      <h3 class="sub" style="margin-top:44px">D.3 AI as the target: defending the models themselves</h3>
       <p class="plain"><b>In plain English:</b> AI models can be attacked too, for example by feeding them bad training data. These are defenses I built and tested in my doctoral project.</p>
       <div class="pair" style="margin-top:12px">
         <div class="rv">

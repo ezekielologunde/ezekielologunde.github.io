@@ -75,7 +75,7 @@
   .step-desc{font-size:14px;color:#334155;}
 
   /* Callout */
-  .callout{border-left:4px solid;border-radius:0 8px 8px 0;padding:13px 18px;margin:16px 0;font-size:14px;}
+  .callout{border:1px solid;border-radius:8px;padding:13px 18px;margin:16px 0;font-size:14px;}
   .callout-title{font-weight:700;font-size:13px;margin-bottom:6px;}
   .callout.info{background:var(--lblue);border-color:var(--blue);}
   .callout.tip{background:var(--lteal);border-color:var(--teal);}
@@ -136,11 +136,11 @@
   /* Do/Dont */
   .tip-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0;}
   .tip-box{border-radius:8px;padding:14px;font-size:13.5px;}
-  .tip-box h4{font-size:13px;font-weight:700;margin-bottom:6px;}
+  .tip-box h3{font-size:13px;font-weight:700;margin:0 0 6px;font-family:inherit;letter-spacing:normal;}
   .tip-box.do{background:var(--lgreen);border:1.5px solid #86efac;}
-  .tip-box.do h4{color:var(--green);}
+  .tip-box.do h3{color:var(--green);}
   .tip-box.dont{background:var(--lred);border:1.5px solid #fca5a5;}
-  .tip-box.dont h4{color:var(--red);}
+  .tip-box.dont h3{color:var(--red);}
 
   /* Footer */
   .footer{margin-top:50px;background:var(--navy);color:#64748b;font-size:12px;font-family:'DM Mono',monospace;padding:18px 44px;text-align:center;}
@@ -215,10 +215,10 @@
 
   <div class="callout yellow">
     <div class="callout-title">&#127919; What This Assignment Is Really About</div>
-    This is not just a research assignment. It tests whether you can <strong>think critically about AI-generated security advice</strong> &mdash; a skill every modern security professional needs. AI tools can produce convincing-sounding plans that miss critical details, ignore regulations, or give unrealistic recommendations. Your job is to spot those gaps and fix them.
+    This is not just a research assignment. It tests whether you can <strong>think critically about AI-generated security advice</strong>: a skill every modern security professional needs. AI tools can produce convincing-sounding plans that miss critical details, ignore regulations, or give unrealistic recommendations. Your job is to spot those gaps and fix them.
   </div>
 
-  <h3>// Assignment at a Glance</h3>
+  <h2 style="font-size:15px;font-weight:700;border-bottom:0;padding-bottom:0;margin:24px 0 10px;font-family:'DM Mono',monospace;letter-spacing:.02em">// Assignment at a Glance</h2>
   <table class="def">
     <thead><tr><th>Part</th><th>What You Do</th><th>Final Product</th></tr></thead>
     <tbody>
@@ -232,7 +232,7 @@
 
   <div class="tip-row">
     <div class="tip-box do">
-      <h4>&#10003; What Earns Full Credit</h4>
+      <h3>&#10003; What Earns Full Credit</h3>
       <ul>
         <li>Specific, original analysis of the AI output</li>
         <li>Examples tied directly to your chosen framework</li>
@@ -242,7 +242,7 @@
       </ul>
     </div>
     <div class="tip-box dont">
-      <h4>&#10007; What Loses Credit</h4>
+      <h3>&#10007; What Loses Credit</h3>
       <ul>
         <li>Accepting the AI output without criticism</li>
         <li>Generic definitions copied from Wikipedia</li>
@@ -255,7 +255,7 @@
 
   <div class="callout info">
     <div class="callout-title">&#128193; Submission Format</div>
-    Upload as <strong>.ppt or .pptx</strong> to Canvas. Free-style design &mdash; no template required. No minimum slide count. Depth and critical thinking matter more than quantity. Every slide should have written explanation, not just bullet points.
+    Upload as <strong>.ppt or .pptx</strong> to Canvas. Free-style design, no template required. No minimum slide count. Depth and critical thinking matter more than quantity. Every slide should have written explanation, not just bullet points.
   </div>
 </div>
 
@@ -269,8 +269,8 @@
   </div>
 </div>
 
-<h3>// Step 1 &mdash; Choose Your Framework</h3>
-<p>Pick <strong>one</strong> of the four frameworks below. Read about it before building slides &mdash; your analysis in later parts will be stronger if you genuinely understand your choice.</p>
+<h3>// Step 1: Choose Your Framework</h3>
+<p>Pick <strong>one</strong> of the four frameworks below. Read about it before building slides, your analysis in later parts will be stronger if you genuinely understand your choice.</p>
 
 <div class="fw-grid">
   <div class="fw-card">
@@ -299,21 +299,21 @@
   </div>
 </div>
 
-<h3>// Step 2 &mdash; Build Your Framework Slides</h3>
+<h3>// Step 2: Build Your Framework Slides</h3>
 <p>Your Part 1 slides must answer all five questions below in your own words. Do not copy text directly from the framework's website.</p>
 
 <div class="slide-card">
   <div class="slide-card-header">
     <span class="slide-label">Slide Set</span>
-    <span class="slide-title-text">Framework Overview &mdash; answer all five questions</span>
+    <span class="slide-title-text">Framework Overview: answer all five questions</span>
   </div>
   <div class="slide-card-body">
     <ul>
-      <li><strong>Purpose</strong> &mdash; What problem does this framework solve? What is it trying to help organizations do?</li>
-      <li><strong>Audience</strong> &mdash; Who is it designed for? All industries? Specific sectors? Large or small organizations?</li>
-      <li><strong>Mandatory or Voluntary?</strong> &mdash; Is compliance legally required for anyone, or is it an optional best practice? For whom?</li>
-      <li><strong>Major Domains or Functions</strong> &mdash; List and briefly explain the main categories or functions the framework uses to organize security activity.</li>
-      <li><strong>Security Maturity</strong> &mdash; How does adopting this framework help an organization improve its security posture over time? What does progress look like?</li>
+      <li><strong>Purpose</strong>: What problem does this framework solve? What is it trying to help organizations do?</li>
+      <li><strong>Audience</strong>: Who is it designed for? All industries? Specific sectors? Large or small organizations?</li>
+      <li><strong>Mandatory or Voluntary?</strong>: Is compliance legally required for anyone, or is it an optional best practice? For whom?</li>
+      <li><strong>Major Domains or Functions</strong>: List and briefly explain the main categories or functions the framework uses to organize security activity.</li>
+      <li><strong>Security Maturity</strong>: How does adopting this framework help an organization improve its security posture over time? What does progress look like?</li>
     </ul>
     <div class="callout tip" style="margin-top:12px;">
       <div class="callout-title">&#128218; Citation Requirement</div>
@@ -326,10 +326,10 @@
   <h4>Part 1 Checklist</h4>
   <ul>
     <li>Framework chosen and clearly named on your first slide</li>
-    <li>All five questions answered in your own words &mdash; not copied from the framework's homepage</li>
+    <li>All five questions answered in your own words, not copied from the framework's homepage</li>
     <li>Major domains or functions listed with at least one sentence explaining each</li>
     <li>At least 2 credible sources cited (in-slide or in notes)</li>
-    <li>Explanation of how the framework improves security maturity &mdash; not just what it is</li>
+    <li>Explanation of how the framework improves security maturity, not just what it is</li>
   </ul>
 </div>
 
@@ -343,8 +343,8 @@
   </div>
 </div>
 
-<h3>// Step 1 &mdash; Define the Five Terms</h3>
-<p>Write definitions <strong>in your own words</strong>. The goal is to show you understand the difference between these terms &mdash; not to recite a textbook. Pay attention to the distinctions column.</p>
+<h3>// Step 1: Define the Five Terms</h3>
+<p>Write definitions <strong>in your own words</strong>. The goal is to show you understand the difference between these terms, not to recite a textbook. Pay attention to the distinctions column.</p>
 
 <table class="def">
   <thead><tr><th>Term</th><th>Plain-Language Meaning</th><th>Common Mistake to Avoid</th></tr></thead>
@@ -352,7 +352,7 @@
     <tr>
       <td>Policy</td>
       <td>A high-level statement of intent or rules set by leadership. Says <em>what</em> must happen and <em>why</em>. Does not explain how.</td>
-      <td>A policy says "employees must use strong passwords" &mdash; it does not say how to create one. That is a procedure.</td>
+      <td>A policy says "employees must use strong passwords", it does not say how to create one. That is a procedure.</td>
     </tr>
     <tr>
       <td>Procedure</td>
@@ -377,25 +377,25 @@
   </tbody>
 </table>
 
-<h3>// Step 2 &mdash; Build the Examples Slide</h3>
+<h3>// Step 2: Build the Examples Slide</h3>
 <p>Create <strong>one slide</strong> that provides a concrete example of each term. All examples must align with your chosen framework and fit the same organizational context.</p>
 
 <div class="slide-card">
   <div class="slide-card-header">
     <span class="slide-label">Required Slide</span>
-    <span class="slide-title-text">Controls and Examples &mdash; one slide, all six items</span>
+    <span class="slide-title-text">Controls and Examples: one slide, all six items</span>
   </div>
   <div class="slide-card-body">
     <ul>
-      <li><strong>1 Policy example</strong> &mdash; e.g., "All remote access must use VPN and MFA, per the Access Control Policy approved by the CISO."</li>
-      <li><strong>1 Procedure example</strong> &mdash; e.g., "When an employee is terminated, IT disables their account within 2 hours using the Offboarding Checklist in the ticketing system."</li>
-      <li><strong>2 Technical control examples</strong> &mdash; e.g., endpoint detection and response (EDR) software; encrypted off-site backups tested quarterly.</li>
-      <li><strong>1 Administrative control example</strong> &mdash; e.g., annual security awareness training required for all staff with completion tracked by HR.</li>
-      <li><strong>1 Physical control example</strong> &mdash; e.g., server room access restricted to IT staff via keycard; access log reviewed monthly by the security team.</li>
+      <li><strong>1 Policy example</strong>: e.g., "All remote access must use VPN and MFA, per the Access Control Policy approved by the CISO."</li>
+      <li><strong>1 Procedure example</strong>: e.g., "When an employee is terminated, IT disables their account within 2 hours using the Offboarding Checklist in the ticketing system."</li>
+      <li><strong>2 Technical control examples</strong>: e.g., endpoint detection and response (EDR) software; encrypted off-site backups tested quarterly.</li>
+      <li><strong>1 Administrative control example</strong>: e.g., annual security awareness training required for all staff with completion tracked by HR.</li>
+      <li><strong>1 Physical control example</strong>: e.g., server room access restricted to IT staff via keycard; access log reviewed monthly by the security team.</li>
     </ul>
     <div class="callout tip" style="margin-top:12px;">
       <div class="callout-title">&#128161; Alignment Means a Named Connection</div>
-      If you chose NIST CSF, state which function each example belongs to (e.g., "Protect" or "Detect"). If you chose CIS Controls, reference the control number (e.g., "CIS Control 6 &mdash; Access Control Management"). This explicit mapping is what "framework alignment" means.
+      If you chose NIST CSF, state which function each example belongs to (e.g., "Protect" or "Detect"). If you chose CIS Controls, reference the control number (e.g., "CIS Control 6, Access Control Management"). This explicit mapping is what "framework alignment" means.
     </div>
   </div>
 </div>
@@ -403,7 +403,7 @@
 <div class="checklist">
   <h4>Part 2 Checklist</h4>
   <ul>
-    <li>All five terms defined in your own words &mdash; not copied from a source</li>
+    <li>All five terms defined in your own words, not copied from a source</li>
     <li>Definitions show you understand how the terms differ from each other</li>
     <li>One examples slide with all six required items present</li>
     <li>Each example explicitly linked to a named part of your chosen framework</li>
@@ -426,7 +426,7 @@
   The point of this part is <strong>not</strong> to show that AI is useful. It is to demonstrate that you can identify what AI gets wrong, oversimplifies, or misses entirely. A student who defends the AI response without critique will lose significant points.
 </div>
 
-<h3>// Step 1 &mdash; Run This Exact Prompt</h3>
+<h3>// Step 1: Run This Exact Prompt</h3>
 <p>Use any AI tool (ChatGPT, Claude, Gemini, Copilot, or similar). Copy and paste this prompt word-for-word:</p>
 
 <div class="ai-prompt">
@@ -446,12 +446,12 @@
   </div>
   <div class="slide-card-body">
     <p>Copy the <strong>complete, unedited AI response</strong> into your slides. Use a small font or multi-slide layout if it is long. Do not summarize or cut it. Graders need to see the full output to evaluate your critique.</p>
-    <p>Label the slide clearly: <em>"AI-Generated Response &mdash; Unedited"</em></p>
+    <p>Label the slide clearly: <em>"AI-Generated Response: Unedited"</em></p>
   </div>
 </div>
 
-<h3>// Step 2 &mdash; Answer All Six Critique Questions</h3>
-<p>On the slides that follow the AI response, answer every question below. Reference specific sentences or sections from the AI output &mdash; do not critique in the abstract.</p>
+<h3>// Step 2: Answer All Six Critique Questions</h3>
+<p>On the slides that follow the AI response, answer every question below. Reference specific sentences or sections from the AI output, do not critique in the abstract.</p>
 
 <div class="step-list">
   <div class="step">
@@ -465,7 +465,7 @@
     <div class="step-n" style="background:var(--purple);">2</div>
     <div class="step-body">
       <div class="step-title">What was too generic?</div>
-      <div class="step-desc">Which recommendations could apply to any organization &mdash; a hospital, a coffee shop, a bank? Point to specific advice that ignored the healthcare clinic context and explain what it missed.</div>
+      <div class="step-desc">Which recommendations could apply to any organization, a hospital, a coffee shop, a bank? Point to specific advice that ignored the healthcare clinic context and explain what it missed.</div>
     </div>
   </div>
   <div class="step">
@@ -493,13 +493,13 @@
     <div class="step-n" style="background:var(--purple);">6</div>
     <div class="step-body">
       <div class="step-title">Did it separate policy from controls?</div>
-      <div class="step-desc">Using what you learned in Part 2 &mdash; did the AI correctly distinguish between policies, procedures, and technical, administrative, and physical controls? Or did it blend them together without explanation?</div>
+      <div class="step-desc">Using what you learned in Part 2, did the AI correctly distinguish between policies, procedures, and technical, administrative, and physical controls? Or did it blend them together without explanation?</div>
     </div>
   </div>
 </div>
 
-<h3>// Step 3 &mdash; Identify At Least 3 AI Weaknesses</h3>
-<p>For each weakness, explain <strong>why it matters in the real world</strong> &mdash; not just that it is a problem, but what could actually go wrong because of it.</p>
+<h3>// Step 3: Identify At Least 3 AI Weaknesses</h3>
+<p>For each weakness, explain <strong>why it matters in the real world</strong>: not just that it is a problem, but what could actually go wrong because of it.</p>
 
 <div class="weakness-grid">
   <div class="wk-card">
@@ -533,9 +533,9 @@
   <ul>
     <li>Full, unedited AI response included and clearly labeled in slides</li>
     <li>All six critique questions answered with references to specific parts of the AI output</li>
-    <li>HIPAA addressed directly &mdash; explain what it actually requires, not just that it exists</li>
+    <li>HIPAA addressed directly, explain what it actually requires, not just that it exists</li>
     <li>At least 3 AI weaknesses identified with real-world explanations of the consequences</li>
-    <li>Analysis quotes or paraphrases specific lines from the AI response &mdash; not vague general statements</li>
+    <li>Analysis quotes or paraphrases specific lines from the AI response, not vague general statements</li>
   </ul>
 </div>
 
@@ -557,7 +557,7 @@
   <div class="step">
     <div class="step-n" style="background:var(--orange);">1</div>
     <div class="step-body">
-      <div class="step-title">Prioritized Controls &mdash; High / Medium / Low</div>
+      <div class="step-title">Prioritized Controls: High / Medium / Low</div>
       <div class="step-desc">Choose your top 5&ndash;8 controls and rank them. Explain the reasoning behind each priority level for this specific clinic. For example: "MFA on the EHR system is High priority because patient records are the primary ransomware target. Annual security training is Medium because it reduces phishing risk but takes longer to show results."</div>
     </div>
   </div>
@@ -565,7 +565,7 @@
     <div class="step-n" style="background:var(--orange);">2</div>
     <div class="step-body">
       <div class="step-title">Cost and Staffing Reality</div>
-      <div class="step-desc">Acknowledge that this clinic likely has no dedicated IT security staff. Recommend free or low-cost tools where possible. Be honest about time requirements. Example: "Enable Windows Defender and configure automatic updates &mdash; this costs nothing and requires no specialized knowledge to maintain long-term."</div>
+      <div class="step-desc">Acknowledge that this clinic likely has no dedicated IT security staff. Recommend free or low-cost tools where possible. Be honest about time requirements. Example: "Enable Windows Defender and configure automatic updates, this costs nothing and requires no specialized knowledge to maintain long-term."</div>
     </div>
   </div>
   <div class="step">
@@ -579,7 +579,7 @@
     <div class="step-n" style="background:var(--orange);">4</div>
     <div class="step-body">
       <div class="step-title">At Least One HIPAA Security Rule Requirement</div>
-      <div class="step-desc">Reference a specific HIPAA Security Rule section by name or code. For example: "&#167;164.312(a)(1) &mdash; Access Controls: limit EHR access to authorized users only, using unique login credentials per staff member." Show that your plan addresses a real legal obligation, not just general best practices.</div>
+      <div class="step-desc">Reference a specific HIPAA Security Rule section by name or code. For example: "&#167;164.312(a)(1), Access Controls: limit EHR access to authorized users only, using unique login credentials per staff member." Show that your plan addresses a real legal obligation, not just general best practices.</div>
     </div>
   </div>
 </div>
@@ -590,36 +590,36 @@
     <span class="slide-title-text">What a Strong Revised Plan Looks Like</span>
   </div>
   <div class="slide-card-body">
-    <p><strong>HIGH PRIORITY &mdash; Implement within 30 days:</strong></p>
+    <p><strong>HIGH PRIORITY: implement within 30 days:</strong></p>
     <ul>
-      <li>Enable MFA on EHR system and staff email. Free via Microsoft 365 or Google Workspace settings. Addresses HIPAA &#167;164.312(d) &mdash; Person or Entity Authentication.</li>
-      <li>Encrypt all laptops and USB drives containing patient data. Use BitLocker (built into Windows &mdash; free). Required under HIPAA Breach Notification Rule to qualify for Safe Harbor.</li>
+      <li>Enable MFA on EHR system and staff email. Free via Microsoft 365 or Google Workspace settings. Addresses HIPAA &#167;164.312(d), Person or Entity Authentication.</li>
+      <li>Encrypt all laptops and USB drives containing patient data. Use BitLocker (built into Windows, free). Required under HIPAA Breach Notification Rule to qualify for Safe Harbor.</li>
     </ul>
-    <p style="margin-top:10px;"><strong>MEDIUM PRIORITY &mdash; Within 90 days:</strong></p>
+    <p style="margin-top:10px;"><strong>MEDIUM PRIORITY: within 90 days:</strong></p>
     <ul>
       <li>Enable automatic OS and application patching. Reduces attack surface with minimal ongoing staff effort.</li>
       <li>Conduct phishing awareness training using free CISA resources or KnowBe4 free trial. Document completion for HIPAA audit readiness.</li>
     </ul>
     <p style="margin-top:10px;"><strong>Basic Incident Response Outline:</strong></p>
     <ol>
-      <li><strong>Detect</strong> &mdash; Unusual system behavior or a ransom note? Any staff member reports it immediately to the clinic manager or office lead.</li>
-      <li><strong>Contain</strong> &mdash; Disconnect the affected device from Wi-Fi and Ethernet. Do not turn the device off. Do not try to fix it yourself.</li>
-      <li><strong>Notify</strong> &mdash; Call your IT provider immediately. If patient data may be affected, contact your HIPAA Privacy Officer within 24 hours to begin breach assessment.</li>
-      <li><strong>Document</strong> &mdash; Record every action taken and the time it occurred. HIPAA may require formal breach notification to HHS within 60 days if patient records were exposed.</li>
+      <li><strong>Detect</strong>: Unusual system behavior or a ransom note? Any staff member reports it immediately to the clinic manager or office lead.</li>
+      <li><strong>Contain</strong>: Disconnect the affected device from Wi-Fi and Ethernet. Do not turn the device off. Do not try to fix it yourself.</li>
+      <li><strong>Notify</strong>: Call your IT provider immediately. If patient data may be affected, contact your HIPAA Privacy Officer within 24 hours to begin breach assessment.</li>
+      <li><strong>Document</strong>: Record every action taken and the time it occurred. HIPAA may require formal breach notification to HHS within 60 days if patient records were exposed.</li>
     </ol>
   </div>
 </div>
 
 <div class="callout warn">
   <div class="callout-title">&#128221; Required: What Did You Change and Why?</div>
-  At the end of Part 4, include a short written explanation (on the slide or in the speaker notes) answering: <em>What specific things did you remove, add, or change from the AI plan &mdash; and what was your reasoning for each change?</em> This is where your critical thinking is most visible.
+  At the end of Part 4, include a short written explanation (on the slide or in the speaker notes) answering: <em>What specific things did you remove, add, or change from the AI plan, and what was your reasoning for each change?</em> This is where your critical thinking is most visible.
 </div>
 
 <div class="checklist">
   <h4>Part 4 Checklist</h4>
   <ul>
     <li>Controls are prioritized (High / Medium / Low) with reasoning for each level</li>
-    <li>Budget and staffing constraints acknowledged &mdash; no unrealistic enterprise-scale recommendations</li>
+    <li>Budget and staffing constraints acknowledged, no unrealistic enterprise-scale recommendations</li>
     <li>At least one free or low-cost tool named specifically</li>
     <li>Incident response outline with at least 4 actionable, plain-language steps</li>
     <li>At least one specific HIPAA Security Rule section referenced by name or code number</li>
@@ -668,55 +668,55 @@
 <div class="callout tip">
   <div class="callout-title">&#128214; Real-World References You Can Use</div>
   <ul style="margin:4px 0;">
-    <li><strong>Change Healthcare breach (2024)</strong> &mdash; Ransomware attack on a healthcare payment processor. Disrupted medical claims processing nationwide for weeks.</li>
-    <li><strong>Advocate Health Care settlement (2016)</strong> &mdash; Unencrypted laptops containing 4 million patient records stolen. $5.55 million HIPAA settlement with HHS.</li>
-    <li><strong>MGM Resorts (2023)</strong> &mdash; Social engineering attack disabled systems for days. Automated security tools failed to detect early lateral movement.</li>
-    <li><strong>Colonial Pipeline (2021)</strong> &mdash; Ransomware shut down fuel supply to the U.S. East Coast. An incident response plan existed but had not been practiced or tested.</li>
+    <li><strong>Change Healthcare breach (2024)</strong>: Ransomware attack on a healthcare payment processor. Disrupted medical claims processing nationwide for weeks.</li>
+    <li><strong>Advocate Health Care settlement (2016)</strong>: Unencrypted laptops containing 4 million patient records stolen. $5.55 million HIPAA settlement with HHS.</li>
+    <li><strong>MGM Resorts (2023)</strong>: Social engineering attack disabled systems for days. Automated security tools failed to detect early lateral movement.</li>
+    <li><strong>Colonial Pipeline (2021)</strong>: Ransomware shut down fuel supply to the U.S. East Coast. An incident response plan existed but had not been practiced or tested.</li>
   </ul>
 </div>
 
 <div class="checklist">
   <h4>Part 5 Checklist</h4>
   <ul>
-    <li>All three questions answered with substantive discussion &mdash; not just listed as bullet points</li>
+    <li>All three questions answered with substantive discussion, not just listed as bullet points</li>
     <li>At least one real regulation named with a specific consequence for non-compliance</li>
     <li>Explanation of why AI cannot replace legal or professional accountability</li>
     <li>Optional but valued: reference to a real breach or enforcement case with a brief explanation of relevance</li>
-    <li>Reflection demonstrates your own professional judgment &mdash; not a generic paragraph praising AI as a useful tool</li>
+    <li>Reflection demonstrates your own professional judgment, not a generic paragraph praising AI as a useful tool</li>
   </ul>
 </div>
 
 
 <!-- GRADING -->
 <h2 id="grading" style="margin-top:44px;">&#128202; Grading Breakdown</h2>
-<p>Graded on depth of analysis and quality of reasoning &mdash; not slide count. A 10-slide presentation with strong analysis outscores a 30-slide deck with surface-level content.</p>
+<p>Graded on depth of analysis and quality of reasoning, not slide count. A 10-slide presentation with strong analysis outscores a 30-slide deck with surface-level content.</p>
 
 <table class="grade">
   <thead><tr><th>Component</th><th>Points</th><th>What Earns Full Points</th></tr></thead>
   <tbody>
-    <tr><td>Part 1 &mdash; Framework Research</td><td>25</td><td>All five questions answered thoroughly, 2+ credible citations, genuine understanding shown beyond the framework homepage</td></tr>
-    <tr><td>Part 2 &mdash; Definitions and Examples</td><td>20</td><td>All five terms defined in original words, examples clearly aligned to the chosen framework, distinction between terms demonstrated</td></tr>
-    <tr><td>Part 3 &mdash; AI Critique</td><td>25</td><td>Full AI response included, all six questions answered with specific references, 3+ weaknesses explained with real-world consequences</td></tr>
-    <tr><td>Part 4 &mdash; Human Revision</td><td>20</td><td>Realistic prioritized plan, HIPAA addressed with specific citation, incident response included, written explanation of what changed and why</td></tr>
-    <tr><td>Part 5 &mdash; Reflection</td><td>10</td><td>All three questions answered with specificity, real regulation or breach referenced, demonstrates professional judgment rather than AI enthusiasm</td></tr>
+    <tr><td>Part 1: Framework Research</td><td>25</td><td>All five questions answered thoroughly, 2+ credible citations, genuine understanding shown beyond the framework homepage</td></tr>
+    <tr><td>Part 2: Definitions and Examples</td><td>20</td><td>All five terms defined in original words, examples clearly aligned to the chosen framework, distinction between terms demonstrated</td></tr>
+    <tr><td>Part 3: AI Critique</td><td>25</td><td>Full AI response included, all six questions answered with specific references, 3+ weaknesses explained with real-world consequences</td></tr>
+    <tr><td>Part 4: Human Revision</td><td>20</td><td>Realistic prioritized plan, HIPAA addressed with specific citation, incident response included, written explanation of what changed and why</td></tr>
+    <tr><td>Part 5: Reflection</td><td>10</td><td>All three questions answered with specificity, real regulation or breach referenced, demonstrates professional judgment rather than AI enthusiasm</td></tr>
   </tbody>
 </table>
 
 <div class="callout danger" style="margin-top:20px;">
   <div class="callout-title">&#9940; Automatic Point Deductions</div>
   <ul>
-    <li><strong>Accepting the AI response without critique</strong> &mdash; significant deduction across Parts 3 and 4</li>
-    <li><strong>Definitions copied from a textbook or website</strong> &mdash; no credit for Part 2 definitions</li>
-    <li><strong>Examples with no framework connection</strong> &mdash; Part 2 examples receive partial credit only</li>
-    <li><strong>Reflection that only praises AI</strong> &mdash; Part 5 requires critical analysis, not enthusiasm</li>
-    <li><strong>No HIPAA mention in Part 3 or 4</strong> &mdash; the scenario involves patient health records; addressing HIPAA is not optional</li>
+    <li><strong>Accepting the AI response without critique</strong>: significant deduction across Parts 3 and 4</li>
+    <li><strong>Definitions copied from a textbook or website</strong>: no credit for Part 2 definitions</li>
+    <li><strong>Examples with no framework connection</strong>: Part 2 examples receive partial credit only</li>
+    <li><strong>Reflection that only praises AI</strong>: Part 5 requires critical analysis, not enthusiasm</li>
+    <li><strong>No HIPAA mention in Part 3 or 4</strong>: the scenario involves patient health records; addressing HIPAA is not optional</li>
   </ul>
 </div>
 
 <div class="callout success" style="margin-top:14px;">
   <div class="callout-title">&#127942; What Distinguishes an Excellent Submission</div>
   <ul>
-    <li>Framework analysis that goes beyond the official overview &mdash; shows you actually read the framework document</li>
+    <li>Framework analysis that goes beyond the official overview, shows you actually read the framework document</li>
     <li>AI critique that quotes specific lines and explains precisely why each is problematic for this scenario</li>
     <li>Revised plan that feels like it was written by someone who has thought about a real clinic's constraints</li>
     <li>Reflection that names real consequences (HIPAA fines, breach notification timelines, professional liability) not just theoretical risks</li>

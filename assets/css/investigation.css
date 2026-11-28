@@ -77,7 +77,7 @@ html:has(body.scene-page) { overflow-anchor: none; }
 .hook__text { grid-column: 1 / span 8; }
 .hook__k { font-family: var(--cf-head); font-weight: 600; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--cf-signal); margin: 0 0 8px; }
 .hook__text p:nth-child(2) { font-size: clamp(20px, 2vw, 24px); line-height: 1.5; max-width: 50ch; }
-.hook__want { font-family: var(--cf-head); font-size: 17px; line-height: 1.5; max-width: 60ch; padding: 12px 14px; border-left: 3px solid var(--cf-signal); background: var(--cf-ground-2); }
+.hook__want { font-family: var(--cf-head); font-size: 17px; line-height: 1.5; max-width: 60ch; padding: 12px 14px; border: 1px solid var(--cf-signal); background: color-mix(in srgb, var(--cf-signal) 8%, var(--cf-ground-2)); }
 .hook__want b { color: var(--cf-text); }
 @media (min-width: 1001px) { .hook .margin-note { grid-column: 10 / -1; } }
 @media (max-width: 1000px) { .hook__text { grid-column: 1 / -1; } }
@@ -93,14 +93,14 @@ html:has(body.scene-page) { overflow-anchor: none; }
 .motion .case__fields > div:nth-child(5) { animation-delay: 1.19s; }
 .motion .case__fields > div:nth-child(6) { animation-delay: 1.25s; }
 .motion .case__actions { opacity: 0; animation: rise .45s var(--ease-out) 1.35s forwards; }
-.motion .case .stamp--land { opacity: 0; animation: stamp-land .42s cubic-bezier(.3, 1.35, .5, 1) 1.55s forwards; }
+.motion .case .stamp--land { opacity: 0; animation: stamp-land .42s cubic-bezier(.22, 1, .36, 1) 1.55s forwards; }
 .motion .case__form { animation: thud .24s ease-out 1.8s; }
 .motion .idcard { opacity: 0; animation: card-in .8s var(--ease-out) .45s forwards; }
 @media (max-width: 1000px) { .motion .idcard { animation-name: card-in-flat; } }
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 @keyframes type-in { to { clip-path: inset(0 0 0 0); } }
-@keyframes stamp-land { 0% { opacity: 0; transform: rotate(-14deg) scale(1.9); } 65% { opacity: 1; transform: rotate(-2deg) scale(.94); } 100% { opacity: 1; transform: rotate(-3deg) scale(1); } }
+@keyframes stamp-land { 0% { opacity: 0; transform: rotate(-14deg) scale(1.9); } 65% { opacity: 1; transform: rotate(-2deg) scale(1.02); } 100% { opacity: 1; transform: rotate(-3deg) scale(1); } }
 @keyframes thud { 45% { transform: translateY(2px); } }
 @keyframes card-in { from { opacity: 0; transform: translateX(48px) rotate(7deg); } to { opacity: 1; transform: rotate(1.2deg); } }
 @keyframes card-in-flat { from { opacity: 0; transform: translateX(32px); } to { opacity: 1; transform: none; } }
@@ -112,7 +112,6 @@ html:has(body.scene-page) { overflow-anchor: none; }
 .route__figure { min-width: 0; }
 @media (min-width: 1280px) { .scene-page .route__grid { padding-right: calc(var(--cf-gutter) + 44px); } }
 .route__sheet { position: relative; background: var(--cf-ground-2); border: 1px solid var(--cf-rule-2); overflow: hidden; }
-.route__sheet::before { content: ""; position: absolute; inset: -60px 0; pointer-events: none; background-image: linear-gradient(rgba(196, 214, 255, .035) 1px, transparent 1px), linear-gradient(90deg, rgba(196, 214, 255, .035) 1px, transparent 1px); background-size: 40px 40px; transform: translateY(var(--grid-y, 0px)); }
 .route__cam { position: relative; will-change: auto; }
 .graph { display: block; width: 100%; height: auto; overflow: visible; }
 .graph--tall { display: none; }
@@ -357,8 +356,8 @@ html:has(body.scene-page) { overflow-anchor: none; }
 .tm__ok { position: absolute; right: 6px; bottom: 6px; font-weight: 800; font-stretch: 75%; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #3fe0b4; border: 2px solid currentColor; padding: 0 4px; transform: rotate(-6deg); opacity: 0; }
 .tm__token { position: absolute; left: 0; bottom: 12px; width: calc(100% / 6); height: 0; pointer-events: none; z-index: 2; opacity: 0; }
 .tm__token::before { content: ""; position: absolute; left: 50%; top: -7px; width: 14px; height: 14px; margin-left: -7px; background: var(--cf-signal); box-shadow: 0 0 0 4px rgba(255, 122, 74, .22); transform: rotate(45deg); }
-.motion .tm.is-live .tm__token { animation: token-x 7s linear infinite; }
-.motion .tm.is-live .tm__ok { animation: gate-ok 7s linear infinite; }
+.motion .tm.is-live .tm__token { animation: token-x 7s linear 1 forwards; }
+.motion .tm.is-live .tm__ok { animation: gate-ok 7s linear 1 forwards; }
 @keyframes token-x {
   0% { opacity: 0; transform: translateX(0); }
   4% { opacity: 1; transform: translateX(0); }
@@ -527,22 +526,21 @@ html:has(body.scene-page) { overflow-anchor: none; }
 .report__status { margin: 0 0 14px; }
 .report .stamp { font-size: 26px; }
 .motion .report__status.is-armed .stamp { opacity: 0; }
-.motion .report__status.is-armed.in .stamp { animation: stamp-land .42s cubic-bezier(.3, 1.35, .5, 1) .1s forwards; }
+.motion .report__status.is-armed.in .stamp { animation: stamp-land .42s cubic-bezier(.22, 1, .36, 1) .1s forwards; }
 
 /* ---------- Reduced motion: final states, no movement ---------- */
 @media (prefers-reduced-motion: reduce) {
   .xtag:hover, .tm__node:hover, .tm__node.is-on { transform: none; }
   .redact::after { transition: none; }
-  .route__sheet::before { transform: none; }
-}
+  }
 
 /* ==========================================================================
    Scene pages (2026-09-24, second pass): plain-English lines, glossary,
    scene index on the first page, page transitions, ambient layer.
    ========================================================================== */
-.plain { font-family: var(--cf-head); font-size: 16px; line-height: 1.5; color: var(--cf-text); max-width: 72ch; margin: 0 0 18px; padding: 8px 0 8px 14px; border-left: 3px solid #3fe0b4; }
+.plain { font-family: var(--cf-head); font-size: 16px; line-height: 1.5; color: var(--cf-text); max-width: 72ch; margin: 0 0 18px; padding: 8px 14px; border: 1px solid #3fe0b4; background: rgba(63, 224, 180, .07); }
 .plain b { font-weight: 700; color: #3fe0b4; letter-spacing: .02em; }
-.report .plain, .route__caption .plain, .mc-plate .plain { color: var(--cf-ink); border-left-color: #0b7a5c; }
+.report .plain, .route__caption .plain, .mc-plate .plain { color: var(--cf-ink); border-color: #0b7a5c; background: rgba(11, 122, 92, .08); }
 .report .plain b { color: #085f47; }
 .subfile .plain { margin-top: 16px; }
 abbr[title] { text-decoration: underline dotted rgba(196, 214, 255, .55); text-underline-offset: 3px; cursor: help; }
@@ -601,17 +599,13 @@ body.modelcard-page { --cf-signal: var(--cf-mint); --signal: var(--cf-mint); --s
 .graph .t-pivot:not(.on-path) .n-meta { fill: #5fcfb0; }
 /* Depth on the ground: a faint cool vignette instead of flat colour. It sits on html, behind the
    ambient canvas; on body it would paint over the animated layer. */
-html { background: radial-gradient(1200px 700px at 78% -10%, rgba(99, 179, 255, .07), transparent 60%), radial-gradient(900px 600px at 6% 110%, rgba(63, 224, 180, .05), transparent 60%), var(--cf-ground); background-attachment: fixed; }
+html { background: var(--cf-ground); background-attachment: fixed; }
 
 /* Colour v2, part 2: the four signal colours become a visible system.
-   A flat four-segment rule tops every page, and each scene link on the home page
-   carries the accent of the page it opens. Flat segments, no smooth gradients. */
+   Each scene link on the home page
+   carries the accent of the page it opens.  */
 .site-head { position: sticky; }
-.site-head::after {
-  content: ""; display: block; position: absolute; left: 0; right: 0; top: 0; height: 3px; pointer-events: none;
-  background: linear-gradient(90deg, var(--cf-hot) 0 25%, var(--cf-mint) 25% 50%, var(--cf-amber) 50% 75%, var(--cf-azure) 75% 100%);
-}
-.scenes li { --sc: var(--cf-hot); border-left: 4px solid var(--sc); transition: background-color .15s; }
+.scenes li { --sc: var(--cf-hot); transition: background-color .15s; }
 .scenes li:nth-child(1) { --sc: var(--cf-hot); }
 .scenes li:nth-child(2) { --sc: var(--cf-amber); }
 .scenes li:nth-child(3) { --sc: var(--cf-azure); }

@@ -69,8 +69,8 @@
 
     <div class="cols rv">
       <div class="block">
-        <span class="block__label">Architecture, by role</span>
         <h3 class="block__title">Two hypervisor nodes, one log pipeline</h3>
+        <span class="block__label">Architecture, by role</span>
         <ul class="checklist">
           <li><strong>Virtualization:</strong> two <abbr title="Software that runs many virtual computers on one physical machine.">Proxmox VE</abbr> nodes running lightweight containers and full virtual machines, kept deliberately unclustered.</li>
           <li><strong>Network services:</strong> an open-source firewall VM, a DNS sinkhole for ad and tracker filtering, and a reverse proxy in front of the web consoles.</li>
@@ -80,8 +80,8 @@
         </ul>
       </div>
       <div class="block">
-        <span class="block__label">What it does</span>
         <h3 class="block__title">From raw logs to a daily digest</h3>
+        <span class="block__label">What it does</span>
         <ul class="checklist">
           <li>Firewall, DNS, proxy, container, Linux and host-agent alert logs are forwarded over syslog into one SIEM index.</li>
           <li>Each source&rsquo;s time zone is normalized so events land in the right search window.</li>
@@ -125,8 +125,8 @@
     <p class="plain"><b>In plain English:</b> what I decided while building the lab, and what went wrong and how it was fixed.</p>
     <div class="cols rv">
       <div class="block">
-        <span class="block__label">Security trade-offs</span>
         <h3 class="block__title">Choosing the safer option</h3>
+        <span class="block__label">Security trade-offs</span>
         <ul class="checklist">
           <li>Kept the firewall console off the reverse proxy, because fronting it would have meant turning off TLS certificate verification.</li>
           <li>Remote shell access to the second node is key-only, and the automation key works from one machine only.</li>
@@ -135,8 +135,8 @@
         </ul>
       </div>
       <div class="block">
-        <span class="block__label">Troubleshooting</span>
         <h3 class="block__title">What the lab taught me</h3>
+        <span class="block__label">Troubleshooting</span>
         <ul class="checklist">
           <li>Found a VPN container that had never worked, crash-looping more than 12,000 times and writing about 361 GB to disk. Retired it and removed its agent.</li>
           <li>Decommissioned an unused DNS filter after confirming it had zero clients, then reused its slot.</li>
@@ -163,8 +163,8 @@
     </div>
     <div class="cols rv">
       <div class="block">
+        <h3 class="block__title">Discovery, identity and triage</h3>
         <span class="badge badge--progress">Doctoral coursework</span>
-        <h3 class="block__title" style="margin-top:12px">Discovery, identity and triage</h3>
         <ul class="checklist">
           <li><strong>Asset inventory:</strong> active and passive discovery against a declared 26-device simulated network confirmed 20 devices (77%) with zero phantom hosts. TCP probing found the most.</li>
           <li><strong>Device identity:</strong> fingerprinting from management-plane self-reports rather than transport banners, with three-witness corroboration and an admissibility gate before any downstream use.</li>
@@ -172,8 +172,8 @@
         </ul>
       </div>
       <div class="block">
+        <h3 class="block__title">From risk models to remediation</h3>
         <span class="badge badge--progress">Doctoral coursework</span>
-        <h3 class="block__title" style="margin-top:12px">From risk models to remediation</h3>
         <ul class="checklist">
           <li><strong>Attack paths:</strong> <abbr title="A map of the steps an attacker could take, from a starting point to a target.">attack graphs</abbr> with k-shortest-path analysis, mapped to MITRE ATT&amp;CK for ICS and exported as STIX 2.1.</li>
           <li><strong>Simulation:</strong> a digital twin built from scan data, with checkpoint rollback for testing remediation before touching the real network.</li>
@@ -183,8 +183,8 @@
       </div>
     </div>
     <div class="block rv" style="margin-top:36px">
-      <span class="block__label">The AI thread</span>
       <h3 class="block__title">Where AI helps, and where it is kept on a leash</h3>
+      <span class="block__label">The AI thread</span>
       <ul class="checklist">
         <li><strong>AI proposes, evidence decides:</strong> <abbr title="Large language model: the kind of AI behind chat assistants, which reads and writes text.">LLM</abbr>-guided mutation fuzzing and AutoML ranking may propose and rank, but a finding closes only on a measured or scoped, simulated witness.</li>
         <li><strong>Models as targets:</strong> a <abbr title="Training one AI model across several sites without sending their raw data to one place.">federated</abbr>, Transformer-based intrusion-detection model trained across simulated sites, with Multi-Krum against poisoned client updates, <abbr title="A mathematical way to learn from data without exposing any single person&rsquo;s or site&rsquo;s records.">differential privacy</abbr> (Gaussian mechanism, R&eacute;nyi accounting) and SCAFFOLD for client drift.</li>
