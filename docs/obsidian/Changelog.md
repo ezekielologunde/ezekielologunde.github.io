@@ -95,3 +95,7 @@ land.
 ---
 
 See [[Project]] for current state and [[Tasks]] for open cleanup items.
+
+## 2026-12-13
+- Added profile.html, llms.txt, robots.txt, sitemap.xml and Person structured data for search and AI discovery.
+- Added the AICWRF preprint and current memberships.

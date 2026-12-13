@@ -1,0 +1,63 @@
+# Ezekiel Ologunde
+
+> Ezekiel Ologunde is a cybersecurity professional in Birmingham, Alabama, who works on security operations, AI security, governance and risk, and cybersecurity teaching. They hold CompTIA Security+ and an M.S. in Cyber Forensics, and are a Doctor of Engineering candidate in Cybersecurity Analytics at The George Washington University (expected August 2027). Based in Birmingham, Alabama. Open to remote work and to relocating within the United States or Canada. Open to work.
+
+Contact: https://ezekielologunde.github.io/contact.html
+
+## Open to these roles
+- Security analyst and SOC analyst
+- Security engineer
+- AI security and AI governance
+- GRC, IT risk and compliance analyst
+- Vulnerability management
+- Identity and access management
+- Systems administration and IT security
+- Cybersecurity and computer science faculty, full time or adjunct
+
+## Skills
+- Security operations: Splunk, Wazuh, incident response, log monitoring, Nessus, Wireshark
+- Governance and risk: Zero Trust architecture, NIST RMF, risk governance, AI and ML threat modeling
+- AI security: Adversarial machine learning, explainable AI, human approval gates for AI tools, local LLMs with Ollama
+- Systems: Active Directory, Proxmox, OPNsense, Python automation, SCADA background
+- Forensics and teaching: Digital forensics, ethical hacking labs, network security instruction
+
+## Experience
+- Founder, Cyntraix, LLC, January 2025 to present
+- Computer Science Instructor, Lawson State Community College, 2025 to present
+- Adjunct Faculty, University of Arizona Global Campus, March 2026 to present
+- Ethical Hacking Instructor, Adrian College, May 2026 to present
+- Cybersecurity Instructor, Syracuse City School District, 2024 to 2025
+- IT Support Specialist, Dreamlabs Softwares, 2020 to 2022
+- IT Officer, Ebonyi State Health Insurance Agency, 2019 to 2020
+- Technical Support Agent, Pulse Technologies, 2016 to 2020
+
+## Education
+- Doctor of Engineering candidate, Cybersecurity Analytics, The George Washington University, expected August 2027
+- M.S. Cyber Forensics, University of Baltimore, 2024
+- B.S. Computer Science and Education, University of Ilorin, 2019
+
+## Certifications
+- CompTIA Security+ (CompTIA, May 2026)
+- Google Cybersecurity Professional Certificate (Google, November 2023)
+- Google IT Support Professional Certificate (Google)
+- AI-Powered Software Development and Generative AI Engineering (App Academy, July 2025)
+- IC3, Internet and Computing Core Certification (February 2026)
+- Networking Basics and Introduction to Cybersecurity (Cisco Networking Academy, 2025)
+- CMMC 2.0 course (LinkedIn Learning, February 2026)
+- Introduction to Generative AI (Google Cloud, May 2023)
+
+## Pages
+- [Profile summary](https://ezekielologunde.github.io/profile.html): the whole profile on one page
+- [Research](https://ezekielologunde.github.io/research.html): papers and preprints, with their review status
+- [Security lab](https://ezekielologunde.github.io/homelab.html): Splunk and Wazuh monitoring lab
+- [Software built](https://ezekielologunde.github.io/built.html): case studies
+- [Model card](https://ezekielologunde.github.io/about.html): detailed background and honest gaps
+- [Contact](https://ezekielologunde.github.io/contact.html)
+
+## Elsewhere
+- [LinkedIn](https://www.linkedin.com/in/ezekiel-ologunde)
+- [GitHub](https://github.com/ezekielologunde)
+- [Google Scholar](https://scholar.google.com/citations?user=KgPm1jsAAAAJ&hl=en)
+- [ORCID](https://orcid.org/0009-0005-7207-8506)
+- [ResearchGate](https://www.researchgate.net/profile/Ezekiel-Ologunde)
+- [Medium](https://medium.com/@ezekielologunde)
