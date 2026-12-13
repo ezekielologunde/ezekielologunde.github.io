@@ -46,6 +46,20 @@ Contact: https://ezekielologunde.github.io/contact.html
 - CMMC 2.0 course (LinkedIn Learning, February 2026)
 - Introduction to Generative AI (Google Cloud, May 2023)
 
+## Public code and reports
+- [ai-security-artifact-audits](https://github.com/ezekielologunde/ai-security-artifact-audits): AI security audit reports with reproducibility material
+- [ai-soc-triage](https://github.com/ezekielologunde/ai-soc-triage): synthetic-alert triage workbench with human review
+- [agent-security-eval](https://github.com/ezekielologunde/agent-security-eval): sandboxed prompt-injection evaluation for AI agents
+- [appsec-pipeline-demo](https://github.com/ezekielologunde/appsec-pipeline-demo): application security scanning in CI
+- [lab-vm-as-code](https://github.com/ezekielologunde/lab-vm-as-code): Terraform provisioning and hardening
+- [homelab-bash-toolkit](https://github.com/ezekielologunde/homelab-bash-toolkit): tested Bash health checks
+
+## Speaking, reviewing and mentoring
+- Presented at the Howard University agentic AI curriculum bootcamp, July 2026
+- Manuscript reviewer, American Journal of Computer Science and Technology, one completed review, August 2026
+- G-Force Mentor, Cyber Ready Professionals, 2025 to 2026
+- Cisco Networking Academy Instructor, 1 Year of Service recognition, October 2026
+
 ## Pages
 - [Profile summary](https://ezekielologunde.github.io/profile.html): the whole profile on one page
 - [Research](https://ezekielologunde.github.io/research.html): papers and preprints, with their review status

@@ -341,8 +341,8 @@ model.assign(role=<span class="tk-s">"security engineering"</span>)  <span class
       <caption class="visually-hidden">Out-of-scope uses</caption>
       <thead><tr><th scope="col">Use</th><th scope="col">Why</th></tr></thead>
       <tbody>
-        <tr><td>SAST, DAST or secret scanning in <abbr title="Continuous integration: automated checks that run every time the code changes.">CI</abbr>/CD</td><td>No pipeline of mine runs these tools yet. A small public repo is planned.</td></tr>
-        <tr><td>Infrastructure as Code (Terraform, Ansible)</td><td>The lab was configured by hand in <abbr title="Software that runs many virtual computers on one physical machine.">Proxmox</abbr> and the shell. Not claimed.</td></tr>
+        <tr><td>Production application security pipelines</td><td>Demo scale only: <a href="https://github.com/ezekielologunde/appsec-pipeline-demo" target="_blank" rel="noopener noreferrer">one small public repo</a> runs SAST, secret and dependency scanning against two planted flaws.</td></tr>
+        <tr><td>Infrastructure as Code at production scale</td><td>One <a href="https://github.com/ezekielologunde/lab-vm-as-code" target="_blank" rel="noopener noreferrer">Terraform exercise</a> on the home lab: provision, harden, verify, destroy. No Ansible.</td></tr>
         <tr><td>Hands-on AWS services</td><td>No account work or artifact on file. Not claimed.</td></tr>
         <tr><td>Paid SOC tier work</td><td>The SIEM lab is real; a paid SOC role is not. Not claimed.</td></tr>
         <tr><td>Addressing the model by a doctoral title</td><td>Checkpoint not released until 2027-08 at the earliest.</td></tr>
@@ -431,7 +431,7 @@ model.assign(role=<span class="tk-s">"security engineering"</span>)  <span class
       <li><b>Small lab, labeled as such.</b> The lab is two small machines at home, not an enterprise. Its numbers are real and small.</li>
       <li><b>Simulated network.</b> Breakwater runs against simulated containers. Nothing in it is presented as client work.</li>
       <li><b>Preprints are not peer review.</b> Twenty-four <abbr title="An online library where researchers post papers, often before or without formal peer review.">SSRN</abbr> preprints show output, not refereeing. The ACM paper is still in preparation.</li>
-      <li><b>Known gaps.</b> No CI security pipeline, Infrastructure as Code, hands-on AWS or paid SOC work on file yet. Each has a small public repo planned, and none moves onto this card until it exists.</li>
+      <li><b>Known gaps.</b> CI security scanning and Infrastructure as Code are shown only at small demo scale. No hands-on AWS or paid SOC work on file yet.</li>
       <li><b>Evidence bias.</b> Fine-tuned on forensics, the model asks &ldquo;how do we know?&rdquo; before agreeing to anything. This is intended behavior.</li>
       <li><b>Author bias.</b> The card was written by the model. Every number links to its exhibit for that reason.</li>
     </ul>
